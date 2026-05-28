@@ -231,7 +231,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ADSRJackBoard .kicad_pro",
+    "filename": "MoritzKlein-ADSR-JackBoard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -267,7 +267,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../Gerbers/Daughter/",
+      "plot": "../Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

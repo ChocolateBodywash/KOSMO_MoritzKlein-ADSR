@@ -1772,6 +1772,15 @@
 					(hide yes)
 				)
 			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
 			(property "ki_keywords" "LED diode"
 				(at 0 0 0)
 				(effects
@@ -4634,7 +4643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "AO_tht:DIP-14_W7.62mm_Socket_LongPads"
 			(at 101.6 83.82 0)
 			(effects
 				(font
@@ -4962,7 +4971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "4ms_Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "AO_tht:DIP-14_W7.62mm_Socket_LongPads"
 			(at 142.24 165.1 0)
 			(effects
 				(font
@@ -5087,6 +5096,15 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 167.64 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 167.64 93.98 0)
 			(effects
 				(font
@@ -5404,7 +5422,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "AO_tht:DIP-14_W7.62mm_Socket_LongPads"
 			(at 71.12 81.28 0)
 			(effects
 				(font
@@ -6049,7 +6067,7 @@
 		(dnp no)
 		(uuid "59d1e6d0-0c23-425e-a49a-c0b04aee0686")
 		(property "Reference" "VR2"
-			(at 123.19 82.55 90)
+			(at 121.92 82.55 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6058,7 +6076,7 @@
 			)
 		)
 		(property "Value" "1M D/R"
-			(at 127.635 82.55 90)
+			(at 127 82.55 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6203,7 +6221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "AO_tht:DIP-14_W7.62mm_Socket_LongPads"
 			(at 71.12 116.84 0)
 			(effects
 				(font
@@ -6665,7 +6683,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "AO_tht:DIP-14_W7.62mm_Socket_LongPads"
 			(at 154.94 81.28 0)
 			(effects
 				(font
@@ -6883,8 +6901,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_US")
-		(at 130.81 76.2 270)
-		(mirror x)
+		(at 130.81 76.2 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6892,7 +6909,7 @@
 		(dnp no)
 		(uuid "8a28df46-ab1d-4b02-8a2c-1a6918b81c2e")
 		(property "Reference" "VR1"
-			(at 127 80.01 90)
+			(at 121.92 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6901,7 +6918,7 @@
 			)
 		)
 		(property "Value" "1M Attack"
-			(at 137.16 80.01 90)
+			(at 127 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
